@@ -1,0 +1,22 @@
+.wishlist-home-route{
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.home-route-path{
+    text-decoration: none;
+    color: black;
+}
+
+.wishlist-addcard-btn{
+    border: 1px solid rgb(253, 58, 58);
+    color:rgb(219, 35, 35) ;
+    background-color: transparent;
+    padding: 10px 20px 10px 20px;
+    border-radius: 5px;
+}
+
+.wishlist-delete{
+    cursor: pointer;
+    color: red
+}

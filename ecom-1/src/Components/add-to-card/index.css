@@ -1,0 +1,239 @@
+.add-to-card-first-con{
+    display: flex;
+    justify-content: space-between;
+    background-color: aliceblue;
+    padding: 20px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.add-card-title-price{
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.add-card-check-btn{
+    border: none;
+    padding: 10px 40px 10px 40px;
+    background-color: rgb(230, 26, 26);
+    color: white;
+    border-radius: 5px;
+}
+  
+.in-de-btn{
+    width: 10px !important;
+}
+
+.add-card-delete{
+    font-size: 15px;
+    color: red;
+    cursor: pointer;
+}
+
+.back-btn {
+    
+    background-color: #20c997; 
+    color: white;
+    border-radius: 30px;
+    padding: 10px 40px 10px 40px;
+    font-size: 16px;
+  }
+
+  .back-btn:hover {
+    background-color: #0bb582;
+    text-decoration: none;
+    color: white;
+
+  }
+
+  .add-t-card-cancel-btn{
+    background-color: transparent;
+    color: black;
+    border: 1px solid gray;
+  }
+
+  .add-t-card-cancel-btn:hover{
+    border: 1px solid gray;
+    background-color: rgb(244, 240, 240);
+    color: black;
+  }
+
+  .add-t-card-remove-btn{
+    background-color: transparent;
+    color: red;
+    border: 1px solid red;
+  }
+  .add-t-card-remove-btn:hover{
+    background-color: rgb(252, 246, 246);
+    color: red;
+    border: 1px solid red;
+  }
+
+  .popup-footer-add{
+    display: flex;
+    justify-content: center;
+  }
+
+  .title-popup-add{
+    margin-left: 100px;
+  }
+
+  .popup-content-add{
+    color: gray;
+    font-size: 18px;
+}
+  
+.continue-add-list{
+  background-color: green;
+  color: white;
+}
+
+.continue-add-list:hover{
+  background-color: rgb(3, 114, 3);
+  color: white;
+}
+
+.add-card-main-no{
+  margin: 30px;
+  display: flex;
+  justify-content: end;
+}
+
+
+/* checkout */
+
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.step {
+  text-align: center;
+  position: relative;
+  flex-grow: 1;
+}
+
+.step::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  top: 50%;
+  left: 0;
+  background-color: #ddd;
+  z-index: 0;
+}
+
+.step.active::before {
+  background-color: #4caf50;
+}
+
+.step-icon {
+  position: relative;
+  display: block;
+  background-color: #ddd;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin: 0 auto;
+  line-height: 30px;
+  font-weight: bold;
+  z-index: 1;
+}
+
+.step.active .step-icon {
+  background-color: #4caf50;
+}
+
+.step-title {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #888;
+}
+
+.step.active .step-title {
+  color: #4caf50;
+}
+
+.checkout-shipping-head{
+  font-size: 17px;
+  text-align: left;
+  color: gray;
+}
+
+.checkout-order-btn{
+  border: none;
+  background-color: #0d8311;
+  color: white;
+  padding: 10px 30px 10px 30px;
+  border-radius: 5px;
+}
+
+.checkout-savings{
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(255, 230, 234);
+  color: rgb(251, 85, 112);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.checkout-main-card{
+  border-radius: 0px;
+}
+
+.check-out-head-icon{
+  text-align: left;
+  color: red;
+}
+
+.checkout-payment-nav{
+  background-color: rgb(246, 244, 244);
+}
+
+.nav-link-checkout{
+  color: black;
+}
+
+.nav-link-checkout.active{
+  color: rgb(255, 0, 115);
+}
+
+.checkout-atm-card{
+  text-align: left;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.checkout-main-card-1{
+  border-radius: 0px;
+  border-color: green;
+}
+
+.atm-input-field{
+  border: none;
+  padding: 0px;
+}
+
+.atm-input-field:focus{
+  box-shadow: none;
+  outline: none;
+}
+
+.atm-input-field::placeholder{
+  color: rgb(211, 207, 207);
+}
+
+.btn-pay-checkout{
+  border: none;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  padding: 7px 30px 7px 30px;
+}

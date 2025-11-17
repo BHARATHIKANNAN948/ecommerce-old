@@ -1,0 +1,250 @@
+/* 
+.container{
+    width: 1200px;
+    height: auto;
+} */
+
+.first-nav{
+  background-color: white;
+ padding: 0px !important;
+}
+
+.navbar_design {
+    background-color: white;
+    /* box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); */
+    border-bottom: 1px solid #e7e7e7;
+    padding: 0px !important;
+}
+
+
+.search-input:focus {
+    border-color: green !important;
+    outline: none;
+    box-shadow: none;
+}
+
+.search-input {
+    padding-left: 30px;
+    border: 1px solid #ccc;
+}
+
+.search-icon {
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: green;
+    pointer-events: none;
+}
+
+.navbar_location {
+    background-color: rgb(215, 213, 213);
+    font-size: 13px;
+}
+
+.navbar_login{
+    font-size: 22px;
+    color: green;
+}
+
+.wishlist-icon{
+  font-size: 22px;
+  color: red;
+}
+
+.navbar_offer{
+    font-size: 13px;
+    background-color: rgb(246, 244, 244);
+}
+
+.navbar_smart{
+    font-size: 13px;
+    background-color: rgb(165, 236, 165);
+    color: rgb(3, 102, 3);
+}
+
+@import url('https://fonts.googleapis.com/css?family=Open+Sans+Condensed:700');
+
+.menu a{
+  text-decoration: none;
+  display: block;
+  position: relative;
+}
+.menu a::before{
+  content: "";
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background: #fff;
+  transition: 0.5s transform ease;
+  transform: scale3d(0,1,1);
+  transform-origin: 0 50%;
+}
+.menu a:hover::before{
+  transform: scale3d(1,1,1);
+}
+
+.menu-3 a::before{
+  transform-origin: 50% 50%;
+  background: #ee82a6;
+}
+
+.navbar_list_header:hover{
+    background-color: #faf9f9;
+    color: #F06292;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.dropdown-item:hover{
+    color: #F06292;
+}
+
+.dropdown-menu{
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* category */
+
+
+.navbar_category {
+    background-color: rgb(35, 123, 66);
+    color: white;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.navbar_category:hover{
+  background-color: rgb(35, 123, 66);
+  color: white;
+}
+
+.dropdown:hover .dropdown-menu {
+  /* display: block; */
+  margin-top: 10px; 
+  cursor: pointer;
+}
+
+  .nav-item-1 {
+    position: relative;
+    display: table-cell;
+    vertical-align: middle;
+    color: #002596;
+    height: 100%;
+    transition: background 0.2s ease;
+  }
+
+  .sub-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    padding: 10px;
+    background: #FFF;
+  }
+  
+  .sub-nav.align-right {
+    left: auto;
+    right: 0;
+  }
+  
+  .sub-nav.open {
+    display: table;
+  }
+  
+  .sub-nav-group {
+    display: table-cell;
+    padding-left: 20px;
+    min-width: 192px;
+    text-align: left;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .sub-nav-group li {
+    position: relative;
+    list-style: none;
+  }
+  
+  .sub-nav-group li:before {
+    content: "\025B8";
+    position: absolute;
+    left: -12px;
+    line-height: 23px;
+    vertical-align: middle;
+  }
+
+  .sub-nav-group{
+    padding: 40px;
+  }
+
+  .sub-nav-group-1{
+    list-style: none;
+    font-size: 15px;
+    padding: 40px;
+    background-color: black;
+    color: white;
+    border-radius: 5px 0px 0px 5px;
+    cursor: pointer;
+  }
+
+  .sub-nav-group-2{
+    background-color: rgb(238, 234, 234);
+    cursor: pointer;
+  }
+
+  .sub-nav-group-3{
+    border-radius: 0px 5px 5px 0px;
+    cursor: pointer;
+  }
+
+  /*  */
+
+  .category-list {
+    background-color: #333;
+    color: white;
+    height: 100%;
+    padding: 10px 0;
+    margin-top: -15px;
+    margin-bottom: -16px; 
+    border-radius: 5px 0px 0px 5px;
+  }
+
+
+  .category-list .dropdown-item {
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+  }
+
+  .category-list .dropdown-item:hover {
+    background-color: #555;
+    border-radius: 5px;
+  }
+
+  .right-content {
+    border-radius: 5px;
+    padding: 20px;
+    background-color: #fff;
+    min-height: 200px;
+    margin-top: -15px;
+    margin-bottom: -16px; 
+  }
+
+  .category-header {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .category-dropdown{
+    /* width: 360px; */
+    background-color: #313131;
+  }
+  
+  /*   */
+
+
+  .like-wishlist{
+    font-size: 13px;
+  }
+  

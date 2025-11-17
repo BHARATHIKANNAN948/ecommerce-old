@@ -1,0 +1,340 @@
+.carousel-item {
+    height: 500px;
+    /* width: 1400px; */
+}
+
+/* Initial setup */
+.carousel-item {
+    opacity: 0;
+    transform-origin: center center;
+    transition: transform 0.3s ease, opacity 0.5s ease;
+  }
+  
+  .carousel-item.active {
+    opacity: 1;
+    animation: zoomIn 0.3s forwards;
+  }
+  
+  /* Zoom-in Animation */
+  @keyframes zoomIn {
+    from {
+        transform: scale(2);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+  }
+  
+  /* Zoom-out Animation */
+  @keyframes zoomOut {
+    from {
+        transform: scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+  }
+  
+  .prev-btn{
+    left: 10px;
+    z-index: 10;
+  }
+  
+  .next-btn{
+    right: 10px;
+    z-index: 10;
+  }
+  
+  .herbs-img{
+    height: 180px;
+  }
+  
+  .herbs-img-1{
+    height: 180px;
+  }
+
+  .carousel-control-prev,
+.carousel-control-next {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.carousel:hover .carousel-control-prev,
+.carousel:hover .carousel-control-next {
+  opacity: 1;
+}
+
+.carousel_prev_icon {
+  background-color: white;
+  color: black;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.carousel_prev_icon_1 {
+  /* background-color: white; */
+  color: black;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.carousel_prev_icon:hover {
+  background-color: #08b02f;
+}
+
+  /* buttons */
+
+  .img_btn_1{
+    background-color: rgb(193, 215, 223);
+    padding: 3px 16px 1px 10px ;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .img_btn_img{
+    border-radius: 10px;
+  }
+
+  .img_btn_3{
+    background-color:mediumaquamarine;
+    padding: 10px 40px 10px 40px ;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .img_btn_4{
+    background-color:rgb(34, 94, 34);
+    color: wheat;
+    padding: 10px 20px 10px 20px ;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .img_btn_5{
+    background-color:rgb(225, 224, 255);
+    padding: 1px 20px 1px 20px ;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .img_btn_6{
+    background-color:rgb(210, 157, 157);
+    padding: 10px 20px 10px 20px ;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  /* card start */
+
+  .card_container{
+    background-color: rgb(245, 239, 239);
+  }
+
+  .add_btn_card{
+    padding: 1px 50px 1px 50px;
+  }
+
+  .badge-card-align{
+    background-color: rgb(206, 248, 206);
+    color: #08b02f;
+    height: 20px;
+    font-size: 12px;
+  }
+
+  .card_rating{
+    font-size: 13px;
+  }
+
+
+  /*fruits  */
+  
+.card_fruit_main {
+    display: inline-block;
+    width: 240px;
+    text-align: center;
+  }
+  
+  .img-container_fruit {
+      height: 230px;
+      width: 200px;
+      overflow: hidden;
+      border-radius: 0px 0px 20px 20px;
+      display: inline-block;
+  }
+  
+  .img-container_fruit img {
+      transform: skew(0deg, -13deg);
+      height: 250px;
+      margin: -35px 0px 0px -70px;
+  }
+  
+  .inner-skew-fruit {
+      display: inline-block;
+      border-radius: 20px;
+      overflow: hidden;
+      padding: 0px;
+      transform: skew(0deg, 13deg);
+      font-size: 0px;
+      margin: 30px 0px 0px 0px;
+      background: #c8c2c2;
+      height: 250px;
+      width: 200px;
+  }
+  
+  .text-container-fruit {
+    box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.2);
+    padding: 120px 20px 20px 20px;
+    border-radius: 20px;
+    background: #fff;
+    margin: -120px 0px 0px 0px;
+    line-height: 19px;
+    font-size: 14px;
+  }
+  
+  .text-container-fruit h3 {
+    margin: 20px 0px 10px 0px;
+    color: #04bcff;
+    font-size: 18px;
+  }
+
+  .link-text {
+    display: block;
+    color: #bda73b;
+    font-size: 1.125em;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: auto 0 0;
+    transition: color .45s ease;
+
+    svg {
+      margin-left: .5em;
+      transition: transform .6s ease;
+      
+      path {
+        transition: fill .45s ease;
+      }
+    }
+  }
+
+  /*  */
+/* 
+  div [class^="col-"]{
+    padding-left:5px;
+    padding-right:5px;
+  }
+  .card{
+    transition:0.5s;
+    cursor:pointer;
+  }
+  .card-title{  
+    font-size:15px;
+    transition:1s;
+    cursor:pointer;
+  }
+  .card-title i{  
+    font-size:15px;
+    transition:1s;
+    cursor:pointer;
+    color:#ffa710
+  }
+  .card-title i:hover{
+    transform: scale(1.25) rotate(100deg); 
+    color:#18d4ca;
+    
+  }
+  .card:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 15px rgba(0,0,0,0.3);
+  }
+  .card-text{
+    height:80px;  
+  }
+  
+  .card::before, .card::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: scale3d(0, 0, 1);
+    transition: transform .3s ease-out 0s;
+    background: rgba(255, 255, 255, 0.1);
+    content: '';
+    pointer-events: none;
+  }
+  .card::before {
+    transform-origin: left top;
+  }
+  .card::after {
+    transform-origin: right bottom;
+  }
+  .card:hover::before, .card:hover::after, .card:focus::before, .card:focus::after {
+    transform: scale3d(1, 1, 1);
+  } */
+
+
+  .truncate {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    position: relative;
+    cursor: pointer;
+}
+.truncate::after {
+    content: '...';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: white;
+    padding: 0 5px;
+}
+.dot {
+    cursor: pointer;
+}
+
+.card-img-top{
+  height: 200px;
+}
+
+.price-rupees-icon{
+  font-size: 12px;
+}
+
+.card-title-product{
+  margin-top: 10px;
+}
+
+.content-dis{
+  font-size: 15px;
+  color: gray;
+}
+
+.card-price-product{
+  font-size: 18px;
+}
+
+.badge {
+  color: white;
+  padding: 0.3em 0.6em;
+  font-weight: bold;
+  font-size: 0.8rem;
+}

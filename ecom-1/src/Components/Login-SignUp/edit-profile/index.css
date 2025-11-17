@@ -1,0 +1,94 @@
+.form-input-place{
+    border-bottom: 1px solid gray;
+}
+
+.form-input-place:focus-within {
+    border-bottom: 2px solid rgb(255, 0, 115);
+}
+
+.form-input-msg:focus-within {
+    border: 2px solid rgb(255, 0, 115);
+}
+
+.form-input-box:focus{
+    box-shadow: none;
+    outline: none;
+}
+
+.edit-form-label{
+    font-size: 18px;
+    font-weight: 600;
+    color: gray;
+}
+
+.edit-button-main{
+    text-align: center;
+}
+
+.edit-btn-update{
+    padding: 10px 30px 10px 30px;
+    background-color: rgb(255, 0, 115);
+    color: white;
+    margin-right: 20px;
+}
+
+.edit-btn-update:hover{
+    background-color: rgb(228, 5, 105);
+    color: white;
+}
+
+.edit-btn-cancel{
+    padding:  10px 30px 10px 30px;
+    background-color: rgb(146, 144, 144);
+    color: white;
+}
+
+.edit-btn-cancel:hover{
+    background-color: rgb(104, 103, 103);
+    color: white;
+}
+
+.edit-card-client{
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+   border: none;
+   border-radius: 0px;
+}
+
+.client-edit-title{
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.profile-client-eye{
+    position: absolute;
+    left: 38%;
+    top: 68%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: gray;
+    background-color: transparent;
+    border: none;
+}
+
+.profile-client-eye-1{
+    position: absolute;
+    left: 81%;
+    top: 68%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: gray;
+    background-color: transparent;
+    border: none;
+}
+
+.profile-client-eye-2{
+    position: absolute;
+    left: 38%;
+    top: 86%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: gray;
+    background-color: transparent;
+    border: none;
+}
+
